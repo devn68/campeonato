@@ -1,0 +1,410 @@
+.team-of-round-surface {
+  display: grid;
+  gap: 18px;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.team-of-round-toolbar {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 18px;
+}
+
+.team-of-round-pills {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: flex-start;
+  width: auto;
+  margin: 0;
+}
+
+.team-of-round-pill {
+  min-width: 160px;
+  max-width: 190px;
+  text-align: center;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+}
+.team-of-round-pill strong {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.98rem;
+  letter-spacing: -0.02em;
+}
+.dashboard-grid.dashboard-grid-modern > .dashboard-team-of-round-section {
+  grid-column: 1 / -1 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0;
+  padding: 26px;
+  border-radius: var(--radius-xl) !important;
+  justify-self: stretch !important;
+  align-self: start !important;
+  margin: 0;
+}
+
+
+
+.dashboard-team-of-round-section::before {
+  display: none;
+}
+
+.team-of-round-pitch-frame {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  border-radius: 24px;
+}
+
+.team-of-round-pitch {
+  position: relative;
+  width: 100%;
+  min-height: clamp(420px, 48vw, 720px);
+  overflow: hidden;
+  border-radius: 24px;
+  border: 0;
+  background-color: #0d6f54;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  isolation: isolate;
+}
+
+.team-of-round-pitch::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(6, 0, 18, 0.02), rgba(2, 8, 18, 0.12));
+  pointer-events: none;
+  z-index: 0;
+}
+
+.team-of-round-guides {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.team-of-round-guide {
+  position: absolute;
+  left: 0;
+  right: 0;
+  border-top: 1px dashed rgba(255, 255, 255, 0.34);
+}
+
+.team-of-round-guide span {
+  position: absolute;
+  left: 14px;
+  top: -11px;
+  padding: 3px 7px;
+  background: rgba(18, 1, 28, 0.62);
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.76);
+  border-radius: 10px;
+}
+
+.team-of-round-player {
+  --player-card-width: clamp(74px, 8vw, 108px);
+  --player-photo-height: clamp(56px, 6.8vw, 82px);
+  position: absolute;
+  width: var(--player-card-width);
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 2;
+  transition: left 0.35s ease, top 0.35s ease, transform 0.25s ease, opacity 0.25s ease;
+  border-radius: 0 !important;
+  pointer-events: none;
+}
+
+.team-of-round-player.is-goalkeeper {
+  --player-card-width: clamp(78px, 8.5vw, 112px);
+}
+
+.team-of-round-player-figure {
+  position: relative;
+  width: 100%;
+  height: var(--player-photo-height);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 1;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.26));
+  border-radius: 0 !important;
+}
+
+.team-of-round-player-photo {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  border-radius: 0 !important;
+}
+
+.team-of-round-player-label {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  min-height: 26px;
+  margin-top: -10px;
+  padding: 5px 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: linear-gradient(180deg, #4f035d, #2a0039);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.28);
+  border-radius: 0 !important;
+}
+
+.team-of-round-player-label strong {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: clamp(0.58rem, 0.9vw, 0.74rem);
+  letter-spacing: 0.01em;
+}
+
+.team-of-round-player-label .team-badge,
+.team-of-round-player-label .team-badge-lg {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 15px;
+}
+
+.team-of-round-player-label .team-badge-fallback {
+  font-size: 0.4rem;
+}
+
+.team-of-round-placeholder .team-of-round-player-figure {
+  display: grid;
+  place-items: center;
+}
+
+.team-of-round-placeholder-dot {
+  width: 30px;
+  height: 30px;
+  border: 1px dashed rgba(255, 255, 255, 0.6);
+  display: grid;
+  place-items: center;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 1rem;
+  font-weight: 800;
+  background: rgba(16, 0, 26, 0.28);
+  border-radius: 10px;
+}
+
+.team-of-round-placeholder .team-of-round-player-label {
+  background: rgba(18, 0, 29, 0.66);
+  border-style: dashed;
+}
+
+.team-of-round-overlay-message {
+  position: absolute;
+  inset: auto 18px 18px;
+  z-index: 1;
+  width: fit-content;
+  max-width: min(100%, 320px);
+  padding: 10px 12px;
+  background: rgba(18, 1, 28, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.88);
+  font-weight: 600;
+  border-radius: 14px;
+}
+
+.team-of-round-empty-note {
+  justify-self: end;
+  text-align: right;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.team-of-round-admin-layout {
+  gap: 18px;
+}
+
+.team-of-round-slot-groups {
+  display: grid;
+  gap: 14px;
+}
+
+.team-of-round-slot-group {
+  padding: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 14px;
+}
+
+.team-of-round-slot-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.team-of-round-slot-head strong {
+  font-size: 0.95rem;
+}
+
+.team-of-round-slot-head span {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.7);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.team-of-round-slot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.team-of-round-preview-card {
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+#team-of-round-admin-preview {
+  width: 100%;
+}
+
+.team-of-round-admin-preview-frame {
+  width: min(100%, 760px);
+  margin: 0 auto;
+  border-radius: 0;
+}
+
+.team-of-round-admin-preview-frame .team-of-round-pitch {
+  min-height: clamp(300px, 44vw, 500px);
+}
+
+.team-of-round-admin-preview-frame .team-of-round-player {
+  --player-card-width: clamp(70px, 9vw, 94px);
+  --player-photo-height: clamp(50px, 7vw, 72px);
+}
+
+.team-of-round-admin-preview-frame .team-of-round-player.is-goalkeeper {
+  --player-card-width: clamp(74px, 9.4vw, 98px);
+}
+
+.team-of-round-admin-preview-frame .team-of-round-guide span {
+  left: 10px;
+}
+
+.team-of-round-form-muted {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.82rem;
+}
+
+@media (max-width: 980px) {
+  .dashboard-team-of-round-section {
+    width: 100%;
+    max-width: 100%;
+    padding: 22px;
+  }
+
+  .team-of-round-toolbar {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+    gap: 14px;
+  }
+
+  .team-of-round-pills {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .team-of-round-empty-note {
+    justify-self: center;
+    text-align: center;
+  }
+
+  .team-of-round-pitch {
+    min-height: clamp(340px, 88vw, 560px);
+  }
+}
+
+@media (max-width: 760px) {
+  .team-of-round-pitch {
+    min-height: 360px;
+  }
+
+  .team-of-round-guide span {
+    left: 8px;
+    font-size: 0.54rem;
+    padding: 3px 5px;
+  }
+
+  .team-of-round-player {
+    --player-card-width: clamp(66px, 18vw, 88px);
+    --player-photo-height: clamp(46px, 15vw, 66px);
+  }
+
+  .team-of-round-player.is-goalkeeper {
+    --player-card-width: clamp(68px, 19vw, 92px);
+  }
+
+  .team-of-round-player-label {
+    min-height: 24px;
+    padding: 4px 6px;
+    margin-top: -8px;
+  }
+
+  .team-of-round-player-label strong {
+    font-size: clamp(0.56rem, 2.4vw, 0.68rem);
+  }
+
+  .team-of-round-player-label .team-badge,
+  .team-of-round-player-label .team-badge-lg {
+    width: 13px;
+    height: 13px;
+    flex-basis: 13px;
+  }
+
+  .team-of-round-slot-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .dashboard-team-of-round-section {
+    padding: 14px;
+  }
+
+  .team-of-round-pill {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .team-of-round-pitch {
+    min-height: 320px;
+  }
+
+  .team-of-round-overlay-message {
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    max-width: none;
+  }
+}
